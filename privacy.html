@@ -27,7 +27,7 @@
 
   <section id="ja" lang="ja">
     <h1>アマチュア写真館 プライバシーポリシー</h1>
-    <p class="meta">制定日：2026年11月30日　／　改定日：2026年12月29日　／　発行元：PONNO</p>
+    <p class="meta">制定日：2026年11月30日　／　改定日：2026年12月30日　／　発行元：PONNO</p>
     <p>「アマチュア写真館」（英語名：Amateur Photo Manager、以下「本アプリ」）における利用者の情報の取り扱いについて説明します。</p>
 
     <h2>1. 収集する情報</h2>
@@ -40,18 +40,29 @@
       <li>写真や、その中の情報（撮影日時・位置情報などの EXIF）を、発行元を含む外部に送信することはありません。</li>
     </ul>
 
-    <h2>3. インターネット通信</h2>
+    <h2>3. 顔のデータ（フェイス）</h2>
+    <ul>
+      <li>利用者が「顔を探す」を押し、<strong>保存に同意したときに限り</strong>、開いているフォルダの写真から顔を探し、同じ人ごとにまとめます。処理はすべて PC の中だけで行います。</li>
+      <li>そのために、顔の部分の小さな画像、顔の特徴を表す数値、写真の場所（ファイルのパス）、利用者が付けた名前、同じ人かどうかの答えを、<strong>利用者の PC の中だけに、暗号化して</strong>保存します。</li>
+      <li>これらは写真の中の人物を整理するためだけに使い、発行元を含む外部に送信することも、第三者に提供することもありません。</li>
+      <li>書き出すアルバムに人物を載せることを利用者が選んだときに限り、その人の顔の小さな画像と名前を、書き出し先のアルバムに入れます（暗号化されません）。選ばなければ入りません。</li>
+      <li>「顔のデータをすべて消す」ボタンで、いつでもすべて消せます。消すと、保存への同意も取り消されます。写真を削除しても、その写真の顔のデータは、このボタンで消すまで残ります。</li>
+    </ul>
+
+    <h2>4. インターネット通信</h2>
     <ul>
       <li>本アプリ自体は<strong>インターネットへ通信しません。</strong>アカウント登録、広告、利用状況の解析（アクセス解析）の機能も含みません。</li>
       <li>ただし、リネームモードの位置情報の欄で利用者が「地図」ボタンを押したときに限り、その地点の座標を含む Google マップのページを、PC の既定のブラウザで開きます。この通信はブラウザと Google の間で行われ、<a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a>が適用されます。</li>
+      <li>書き出したアルバム（HTML）に「地図リンク」を付けた場合（最初はオフ）、アルバムには撮影場所の座標が書き込まれ、リンクを押すと同じように Google マップが開きます。</li>
     </ul>
 
-    <h2>4. PC 内に保存する情報</h2>
+    <h2>5. PC 内に保存する情報</h2>
     <p>本アプリは、次の情報を<strong>利用者の PC の中だけに</strong>保存します。</p>
     <table>
       <tr><th>保存する内容</th><th>例</th><th>保存場所</th></tr>
       <tr><td>設定</td><td>表示言語、タグの名前、自動補正の強さ、ファイル名の形式 など</td><td><code>%APPDATA%\AmateurPhotoManager</code></td></tr>
       <tr><td>タイムラインの作業途中</td><td>並べた写真の場所（ファイルのパス）と日時、時刻カードのメモ（直近の作業フォルダの分だけ）</td><td><code>%APPDATA%\AmateurPhotoManager</code></td></tr>
+      <tr><td>顔のデータ（同意したときだけ）</td><td>顔の小さな画像、顔の特徴を表す数値、写真の場所、人物の名前（暗号化）</td><td><code>%APPDATA%\AmateurPhotoManager\faces</code></td></tr>
       <tr><td>「元に戻す」のためのバックアップ</td><td>リネームや日時・位置情報の変更前の情報（直近10回分）</td><td><code>%LOCALAPPDATA%\AmateurPhotoManager</code></td></tr>
     </table>
     <ul>
@@ -60,16 +71,16 @@
       <li>本アプリをアンインストールすると、Microsoft Store 版ではこれらの情報も削除されます。手動で消したい場合は、上記のフォルダを削除してください。</li>
     </ul>
 
-    <h2>5. Microsoft Store について</h2>
+    <h2>6. Microsoft Store について</h2>
     <p>本アプリの入手やアップデートは Microsoft Store を通じて行われます。その際の情報の取り扱いは、<a href="https://privacy.microsoft.com/ja-jp/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。発行元がこれらの情報を受け取ることはありません。</p>
 
-    <h2>6. 子どもの利用</h2>
+    <h2>7. 子どもの利用</h2>
     <p>本アプリは個人情報を収集しないため、年齢を問わず利用できます。</p>
 
-    <h2>7. このポリシーの変更</h2>
+    <h2>8. このポリシーの変更</h2>
     <p>内容を変更する場合は、このページを更新し、制定日を改めます。</p>
 
-    <h2>8. お問い合わせ</h2>
+    <h2>9. お問い合わせ</h2>
     <p>本アプリの情報の取り扱いに関するお問い合わせは、次の連絡先までお願いします。<br>
        発行元：PONNO<br>
        連絡先：ponno.app@gmail.com</p>
@@ -79,7 +90,7 @@
 
   <section id="en" lang="en">
     <h1>Amateur Photo Manager Privacy Policy</h1>
-    <p class="meta">Effective date: November 30, 2026 &nbsp;/&nbsp; Last updated: December 29, 2026 &nbsp;/&nbsp; Publisher: PONNO</p>
+    <p class="meta">Effective date: November 30, 2026 &nbsp;/&nbsp; Last updated: December 30, 2026 &nbsp;/&nbsp; Publisher: PONNO</p>
     <p>This policy explains how Amateur Photo Manager (Japanese name: アマチュア写真館, "the app") handles your information.</p>
 
     <h2>1. Information we collect</h2>
@@ -92,18 +103,29 @@
       <li>Your photos and the information in them (EXIF such as the date taken and location) are never sent to the publisher or anyone else.</li>
     </ul>
 
-    <h2>3. Internet communication</h2>
+    <h2>3. Face data (Faces mode)</h2>
+    <ul>
+      <li><strong>Only when you click "Find Faces" and agree to storing the data</strong>, the app finds faces in the photos of the open folder and groups them by person. All processing happens on your PC.</li>
+      <li>To do this, the app stores small images of the faces, numbers that describe each face, photo locations (file paths), the names you add, and your answers about who is the same person, <strong>encrypted and only on your PC</strong>.</li>
+      <li>This data is used only to organize the people in your photos. It is never sent to the publisher or anyone else, and never shared with third parties.</li>
+      <li>Only if you choose to include people in an album you export, small face images and names of those people are written into that album (not encrypted). Otherwise they are not included.</li>
+      <li>You can delete all of it at any time with the "Delete All Face Data" button, which also withdraws your consent. If you delete a photo, its face data remains until you use this button.</li>
+    </ul>
+
+    <h2>4. Internet communication</h2>
     <ul>
       <li>The app itself <strong>does not connect to the internet.</strong> It has no account, no advertising and no analytics.</li>
       <li>The only exception is when you click the "Map" button in the location section of Rename mode: the app then opens a Google Maps page containing those coordinates in your default browser. That connection is between your browser and Google, and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> applies.</li>
+      <li>If you choose to add map links to an exported album (HTML; off by default), the album contains the coordinates of where photos were taken, and clicking a link opens Google Maps in the same way.</li>
     </ul>
 
-    <h2>4. Information stored on your PC</h2>
+    <h2>5. Information stored on your PC</h2>
     <p>The app stores the following <strong>only on your PC</strong>:</p>
     <table>
       <tr><th>What</th><th>Examples</th><th>Location</th></tr>
       <tr><td>Settings</td><td>Display language, tag names, auto-enhance strength, file name format, etc.</td><td><code>%APPDATA%\AmateurPhotoManager</code></td></tr>
       <tr><td>Timeline work in progress</td><td>Locations (file paths) and dates of the photos you placed, and time card notes (most recent working folder only)</td><td><code>%APPDATA%\AmateurPhotoManager</code></td></tr>
+      <tr><td>Face data (only if you agree)</td><td>Small face images, numbers that describe each face, photo locations and people's names (encrypted)</td><td><code>%APPDATA%\AmateurPhotoManager\faces</code></td></tr>
       <tr><td>Backups for Undo</td><td>Information from before a rename or a date/location change (last 10 operations)</td><td><code>%LOCALAPPDATA%\AmateurPhotoManager</code></td></tr>
     </table>
     <ul>
@@ -112,16 +134,16 @@
       <li>Uninstalling the Microsoft Store version also removes this information. To remove it manually, delete the folders above.</li>
     </ul>
 
-    <h2>5. Microsoft Store</h2>
+    <h2>6. Microsoft Store</h2>
     <p>The app is obtained and updated through the Microsoft Store. Information handled in that process is governed by the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>. The publisher does not receive this information.</p>
 
-    <h2>6. Children</h2>
+    <h2>7. Children</h2>
     <p>Because the app collects no personal information, it can be used by people of any age.</p>
 
-    <h2>7. Changes to this policy</h2>
+    <h2>8. Changes to this policy</h2>
     <p>If this policy changes, this page will be updated along with its effective date.</p>
 
-    <h2>8. Contact</h2>
+    <h2>9. Contact</h2>
     <p>For questions about how the app handles information, please contact:<br>
        Publisher: PONNO<br>
        Contact: ponno.app@gmail.com</p>
